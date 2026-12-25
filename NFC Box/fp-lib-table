@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "220pF capacitor") (type "KiCad") (uri "${KIPRJMOD}/libraries/220pF capacitor.pretty") (options "") (descr ""))
+	(lib (name "NFC") (type "KiCad") (uri "${KIPRJMOD}/libraries/NFC.pretty") (options "") (descr ""))
+)

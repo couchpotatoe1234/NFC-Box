@@ -2721,16 +2721,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 91.44) (xy 133.35 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69ff8f41-fcce-4a1e-86d8-bcf0aa42a86f")
-	)
-	(wire
-		(pts
 			(xy 121.92 113.03) (xy 124.46 113.03)
 		)
 		(stroke
@@ -2758,6 +2748,16 @@
 			(type default)
 		)
 		(uuid "ab5cb7f5-3b2b-4f00-a43c-dcc81f56b399")
+	)
+	(wire
+		(pts
+			(xy 124.46 91.44) (xy 133.35 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db259dde-34e4-42bb-a636-931acfda408e")
 	)
 	(wire
 		(pts
@@ -2790,7 +2790,7 @@
 		(uuid "f0b8b008-edb2-4d5e-aedc-b6a183f743b4")
 	)
 	(label "T1"
-		(at 120.65 83.82 0)
+		(at 119.38 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2850,7 +2850,7 @@
 		(uuid "78639946-1152-4d2a-927f-414ca94ab43a")
 	)
 	(label "T2"
-		(at 116.84 105.41 0)
+		(at 116.84 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3644,7 +3644,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 115.57 91.44 90)
+		(at 114.3 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3655,7 +3655,7 @@
 		(fields_autoplaced yes)
 		(uuid "49f5c513-c607-410f-a8e3-27dd91a9dd15")
 		(property "Reference" "#PWR012"
-			(at 119.38 91.44 0)
+			(at 118.11 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3666,7 +3666,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 111.76 91.4399 90)
+			(at 110.49 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3677,7 +3677,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 91.44 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3688,7 +3688,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 91.44 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3699,7 +3699,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 115.57 91.44 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3801,7 +3801,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 116.84 110.49 270)
+		(at 116.84 115.57 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3812,7 +3812,7 @@
 		(fields_autoplaced yes)
 		(uuid "531cfcb6-c33b-4d17-99bb-996922fe3980")
 		(property "Reference" "Q2"
-			(at 116.84 116.84 90)
+			(at 116.84 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3822,7 +3822,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 116.84 119.38 90)
+			(at 116.84 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3832,7 +3832,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 114.935 115.57 0)
+			(at 118.745 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3845,7 +3845,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 113.03 115.57 0)
+			(at 120.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3857,7 +3857,7 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 116.84 110.49 0)
+			(at 116.84 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4156,7 +4156,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 72.39 129.286 90)
 			(hide yes)
 			(show_name no)
@@ -4349,7 +4349,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "220pF capacitor:CAP_FG14_TDK"
 			(at 67.0052 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4513,7 +4513,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 140.97 96.266 0)
 			(hide yes)
 			(show_name no)
@@ -4645,7 +4645,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 120.65 88.9 270)
+		(at 119.38 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4656,7 +4656,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4f318bc-b712-4521-998c-2287a7ce22ea")
 		(property "Reference" "Q1"
-			(at 120.65 95.25 90)
+			(at 119.38 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4666,7 +4666,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 120.65 97.79 90)
+			(at 119.38 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4676,7 +4676,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 118.745 93.98 0)
+			(at 121.285 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4689,7 +4689,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 116.84 93.98 0)
+			(at 123.19 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4701,7 +4701,7 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 120.65 88.9 0)
+			(at 119.38 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4763,7 +4763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 140.97 111.506 0)
 			(hide yes)
 			(show_name no)
