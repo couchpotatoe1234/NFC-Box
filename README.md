@@ -1,10 +1,10 @@
 # NFC-Box
 a gift box that opens when u tap it with your phone. It uses some NFC chip to harvest power from the phones like NFC field or smth, which triggers the MCU, a STM32 Low power chip, which then triggers 2 servo motors to open the box, my design could be improved, yes and so could like everything else about it, but im learning ykyk.  
-!(schematics)[schematics.png]  
+![schematics](schematics.png)  
 schematics  
-!(pcb)[pcb.png]  
+![pcb](pcb.png)  
 pcb design  
-!(case)[box.png]  
+![case](box.png)  
 my rlly bad case heh  
 
 # BOM
